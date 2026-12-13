@@ -15,3 +15,8 @@ void addShift() {
 
     cout << "\nEnter number of shifts: ";
     cin >> n;
+
+     if (n < 1 || n > 50) {
+        cout << "Invalid number of shifts!";
+        return;
+    }
